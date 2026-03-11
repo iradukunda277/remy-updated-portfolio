@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jean Remy Iradukunda - EPITA Computer Science student portfolio" />
+    <title>IRADUKUNDA JEAN REMY — Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a class="logo" href="#hero">
+                <img src="assets/logo.png" alt="Logo">
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#games">Games</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="menu-icon" id="menu-toggle" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#games">Games</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-static-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-logo">IRADUKUNDA JEAN REMY</div>
+
+            <h1 class="hero-title">THE RISE OF A FUTURE ENGINEER</h1>
+
+            <p class="hero-subtitle">EPITA COMPUTER SCIENCE STUDENT</p>
+
+            <div class="hero-links">
+                <a href="#about">ABOUT ME</a>
+                <span>|</span>
+                <a href="#projects">VIEW PROJECTS</a>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator">
+            <div class="mouse">
+                <span class="wheel"></span>
+            </div>
+            <span>SCROLL DOWN</span>
+        </a>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-wrapper container">
+            <div class="section-label">About Me</div>
+            <h2 class="section-title">Who Am I</h2>
+
+            <div class="about-panel">
+                <div class="about-photo-wrapper">
+                    <img src="assets/profile.jpg" alt="Jean Remy portrait" />
+                </div>
+
+                <div class="about-text">
+                    <h4>About Me</h4>
+                    <h3>I’m a Computer Science Student at EPITA</h3>
+
+                    <p>
+                        I am currently enrolled in the Bachelor of Science in Computer Science at EPITA in Paris.
+                        My program is taught entirely in English and combines software development, databases,
+                        system architecture, operating systems, and mathematical foundations.
+                    </p>
+
+                    <p>
+                        I enjoy turning ideas into working solutions. My current work now goes beyond front-end pages
+                        into backend API design, routing integration, geocoding, booking logic, and database-backed
+                        application architecture. I am actively looking for internships, scholarships, and academic
+                        opportunities where I can keep building, learning, and contributing.
+                    </p>
+
+                    <div class="skills-grid">
+                        <div class="skill-item"><span><strong>HTML / CSS</strong><span class="stars">★★★★★</span></span>
+                        </div>
+                        <div class="skill-item"><span><strong>JavaScript</strong><span class="stars">★★★★☆</span></span>
+                        </div>
+                        <div class="skill-item"><span><strong>Python</strong><span class="stars">★★★★☆</span></span>
+                        </div>
+                        <div class="skill-item"><span><strong>SQL / Databases</strong><span
+                                    class="stars">★★★★★</span></span></div>
+                        <div class="skill-item"><span><strong>Flask</strong><span class="stars">★★★★☆</span></span>
+                        </div>
+                        <div class="skill-item"><span><strong>PostgreSQL</strong><span class="stars">★★★★☆</span></span>
+                        </div>
+                        <div class="skill-item"><span><strong>Linux</strong><span class="stars">★★★★☆</span></span>
+                        </div>
+                        <div class="skill-item"><span><strong>System Architecture</strong><span
+                                    class="stars">★★★★☆</span></span></div>
+                        <div class="skill-item"><span><strong>Routing / Geocoding</strong><span
+                                    class="stars">★★★★☆</span></span></div>
+                        <div class="skill-item"><span><strong>Problem Solving</strong><span
+                                    class="stars">★★★★☆</span></span></div>
+                    </div>
+
+                    <a href="assets/Iradukunda_Jean_Remy_CV.pdf" class="btn-download" target="_blank" rel="noopener">
+                        View CV
+                    </a>
+                </div>
+            </div>
+
+            <div id="education" class="services">
+                <div class="services-header">
+                    <div class="section-label">Education</div>
+                    <h2 class="section-title">Academic Profile</h2>
+                </div>
+
+                <div class="education-grid">
+                    <div class="service-card education-card-wide">
+                        <div class="service-icon">🎓</div>
+                        <div class="service-title">EPITA — Bachelor of Science in Computer Science (BSc - CTI)</div>
+                        <div class="service-text">
+                            Fall 2025 intake · Full-time program · Taught entirely in English · Program runs through
+                            September 2028.
+                            French courses and cultural integration are included in the program.
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">📘</div>
+                        <div class="service-title">Semester 1 Result</div>
+                        <div class="service-text">
+                            Semester average: <strong>13.17</strong><br>
+                            Validated ECTS: <strong>30</strong><br>
+                            Graduation year: <strong>2028</strong>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🧮</div>
+                        <div class="service-title">Strongest Verified Courses</div>
+                        <div class="service-text">
+                            Relational Databases (20.0)<br>
+                            Algebra 1 (19.96)<br>
+                            Python (17.5)<br>
+                            Windows OS Fundamentals (17.37)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services coursework-wrap">
+                <div class="services-header">
+                    <div class="section-label">Core Coursework</div>
+                    <h2 class="section-title">Subjects That Shape My Foundation</h2>
+                </div>
+
+                <div class="coursework-grid">
+                    <div class="service-card">
+                        <div class="service-title">AI Module 1</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Introduction to Linux</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Information Systems Architecture</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Windows OS Fundamentals</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Programming with Python</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Relational Databases</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Web Programming</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Algorithms & Data Structures</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Algebra 1</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Number Systems</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Probabilities & Statistics</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-title">Corporate Social Responsibility</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services">
+                <div class="services-header">
+                    <div class="section-label">What I Can Do</div>
+                    <h2 class="section-title">Technical Strengths</h2>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <div class="service-title">Web Development</div>
+                        <div class="service-text">
+                            Building structured, responsive interfaces using HTML, CSS, and JavaScript, with attention
+                            to layout, usability, and clean visual presentation.
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🧩</div>
+                        <div class="service-title">Back-End Development</div>
+                        <div class="service-text">
+                            Using Python, Flask, Java, and SQL to implement logic, handle routes, structure
+                            applications, and connect software to data.
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🗄️</div>
+                        <div class="service-title">Database Design</div>
+                        <div class="service-text">
+                            Designing relational data structures, writing queries, and building database-backed features
+                            informed by coursework and project implementation.
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🛣️</div>
+                        <div class="service-title">Routing & Geocoding</div>
+                        <div class="service-text">
+                            Working with OSRM, OpenRouteService, and Nominatim to support route calculation, place
+                            search, and coordinate-based workflow logic.
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🐧</div>
+                        <div class="service-title">Linux & System Fundamentals</div>
+                        <div class="service-text">
+                            Comfortable working in Linux environments, using the command line, and understanding core
+                            system and operating environment concepts.
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🧠</div>
+                        <div class="service-title">Algorithms & Problem Solving</div>
+                        <div class="service-text">
+                            Applying algorithmic thinking to analyze problems, structure solutions, debug
+                            implementations, and improve reliability.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container projects-wrapper">
+            <div class="section-label">Projects</div>
+            <h2 class="section-title">Work That Shows How I Learn by Building</h2>
+
+            <div class="project-feature-card">
+                <div class="project-feature-copy">
+                    <div class="section-label">Current Solo Project</div>
+                    <h3>MUHI TRANSPORT — Transport Platform Backend & Architecture</h3>
+                    <p>
+                        MUHI TRANSPORT is a Rwanda-focused transport platform project designed to support a public
+                        website,
+                        customer booking flow, admin/dispatcher operations, driver workflows, and partner/vehicle-owner
+                        onboarding.
+                    </p>
+                    <p>
+                        I am developing this project alone, with the current focus on backend API architecture,
+                        routing integration, geocoding, booking flow logic, and pricing preparation.
+                    </p>
+                    <p>
+                        The backend architecture uses Flask and PostgreSQL, with modular blueprints, local OSRM routing,
+                        production OpenRouteService routing, and Nominatim-based place search.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Flask</span>
+                        <span>PostgreSQL</span>
+                        <span>SQLAlchemy</span>
+                        <span>Flask-Migrate</span>
+                        <span>JWT</span>
+                        <span>OSRM</span>
+                        <span>OpenRouteService</span>
+                        <span>Nominatim</span>
+                        <span>Solo Project</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-feature-card">
+                <div class="project-feature-copy">
+                    <div class="section-label">Featured Academic Project</div>
+                    <h3>SAINT RÉMY — Luxury Cosmetics E-Commerce Platform</h3>
+                    <p>
+                        SAINT RÉMY was developed in a group academic context around a luxury cosmetics e-commerce brief.
+                        The expected product included a premium buyer experience together with seller/admin visibility
+                        for orders, products, and dashboard information.
+                    </p>
+                    <p>
+                        Based on the uploaded repository history, project structure, screenshots, and submission
+                        evidence,
+                        I would position myself as the primary implementation contributor behind the working
+                        application.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Flask</span>
+                        <span>MySQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Role-Based UI</span>
+                    </div>
+                </div>
+
+                <div class="project-feature-gallery">
+                    <img src="assets/projects/rla-catalog.png" alt="SAINT RÉMY catalog view">
+                    <img src="assets/projects/rla-dashboard.png" alt="SAINT RÉMY dashboard view">
+                    <img src="assets/projects/rla-orders.png" alt="SAINT RÉMY orders view">
+                </div>
+            </div>
+
+            <div class="mini-project-grid">
+                <div class="service-card">
+                    <div class="service-icon">🐍</div>
+                    <div class="service-title">Lab 4 — Word Game</div>
+                    <div class="service-text">
+                        Console-based Python word guessing game inspired by Hangman, with random word selection,
+                        masked word display, guessed letter tracking, incorrect guess tracking, win/lose detection,
+                        replay support, and tests for the core game-state update logic.
+                    </div>
+                    <a class="project-link" href="https://github.com/iradukunda277/lab4-word-game.git" target="_blank"
+                        rel="noopener">
+                        View GitHub Repo
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <div class="service-title">Personal Portfolio Website</div>
+                    <div class="service-text">
+                        Custom personal portfolio designed and coded in a cinematic black-and-gold style
+                        to present my academic profile, technical strengths, and project work professionally.
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎮</div>
+                    <div class="service-title">Tic Tac Toe Mini Project</div>
+                    <div class="service-text">
+                        Browser-based game built with HTML, CSS, and JavaScript to practice DOM manipulation,
+                        interaction logic, state handling, and user feedback.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="games" class="games-section">
+        <div class="container games-wrapper">
+            <div class="section-label">Games I Built</div>
+            <h2 class="section-title">Tic Tac Toe</h2>
+            <p class="games-intro">
+                A simple Tic Tac Toe game built with HTML, CSS and JavaScript to practice DOM manipulation,
+                game logic and user interaction.
+            </p>
+
+            <div class="ttt-card">
+                <div class="ttt-header">
+                    <h3 class="ttt-title">Play Tic Tac Toe</h3>
+                    <p class="ttt-subtitle">Two players · X vs O</p>
+                </div>
+
+                <div id="ttt-status" class="ttt-status">
+                    Player <span class="ttt-player">X</span>, it's your turn.
+                </div>
+
+                <div class="ttt-board">
+                    <div class="ttt-cell" data-index="0"></div>
+                    <div class="ttt-cell" data-index="1"></div>
+                    <div class="ttt-cell" data-index="2"></div>
+                    <div class="ttt-cell" data-index="3"></div>
+                    <div class="ttt-cell" data-index="4"></div>
+                    <div class="ttt-cell" data-index="5"></div>
+                    <div class="ttt-cell" data-index="6"></div>
+                    <div class="ttt-cell" data-index="7"></div>
+                    <div class="ttt-cell" data-index="8"></div>
+                </div>
+
+                <button id="ttt-restart" class="ttt-restart">Restart Game</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container contact-wrapper">
+            <div class="section-label">Contact</div>
+            <h2 class="section-title">Let’s Get in Touch</h2>
+            <p class="contact-intro">
+                Feel free to reach out for internship opportunities, collaborations, scholarships, or academic
+                opportunities.
+            </p>
+
+            <div class="contact-grid">
+                <a href="mailto:iradukundajeanremy@gmail.com" class="contact-card link-card">
+                    <div class="contact-icon gmail"><i class="fa-solid fa-envelope"></i></div>
+                </a>
+
+                <a href="tel:+33571100575" class="contact-card link-card">
+                    <div class="contact-icon phone"><i class="fa-solid fa-phone"></i></div>
+                </a>
+
+                <a href="https://discordapp.com/users/Remy080720" target="_blank" class="contact-card link-card">
+                    <div class="contact-icon discord"><i class="fa-brands fa-discord"></i></div>
+                </a>
+
+                <a href="https://wa.me/250791392704" target="_blank" class="contact-card link-card">
+                    <div class="contact-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+                </a>
+
+                <a href="https://www.instagram.com/iradukundajeanremy" target="_blank" class="contact-card link-card">
+                    <div class="contact-icon instagram"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
